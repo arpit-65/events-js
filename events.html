@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+  body {
+    background-color: #121212;
+    color: #ffffff;
+  }
+</style>
+
+</head>
+<body>
+    <h1> my Intro</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis consequatur vel expedita, odit nihil tempora temporibus magni quasi iste aliquid aliquam. Facere officiis iste voluptate sed facilis? Sequi, nemo eum.</p>
+
+    <input type="text" placeholder="name">
+</body>
+<script>
+    // let h1 = document.querySelector("h1");
+
+    // h1.addEventListener("click", function (){
+    //     h1.style.color = "red";
+    // })
+
+
+    // let p = document.querySelector("p");
+
+    // p.addEventListener("click",function(){
+    //     p.style.color = "black";
+    // })
+
+
+let p = document.querySelector("p");
+// p.addEventListener("dblclick",function(){
+//     p.style.color = "yellow";
+// })
+
+// function dblclick (){
+//   p.style.color = "yellow";
+// }
+
+// p.addEventListener("dblclick", dblclick);
+// p.removeEventListener("dblclick",dblclick);
+
+// p.addEventListener("dblclick",function(){
+//   p.style.color = "red";
+// })
+
+
+// INPUT 
+
+let input = document.querySelector("input")
+
+// input.addEventListener("input", function (){
+//   console.log("typed")
+  
+// });
+
+//  input.addEventListener("input",function(data){
+//   console.log(data);
+//  }
+
+//  );
+
+
+input.addEventListener("input",function(dets){
+  if(dets.data !== null){
+    console.log(dets.data);
+  }
+})
+
+</script>
+</html>
